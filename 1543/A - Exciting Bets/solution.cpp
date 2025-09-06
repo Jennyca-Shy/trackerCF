@@ -1,0 +1,1 @@
+#include <iostream>using namespace std; int main(){    int t; cin >> t;    while(t--){        long long a, b; cin >> a >> b;        long long diff = abs(a-b);         if(a==b){            cout << "0 0" << endl;        }        else{            cout << diff << " " << min(a%diff, diff-a%diff) << endl;        }                    }     return 0;}
