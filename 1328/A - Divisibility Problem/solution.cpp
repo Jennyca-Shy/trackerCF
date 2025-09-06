@@ -1,0 +1,1 @@
+#include <iostream>using namespace std; int main(){    int t; cin >> t;    while(t--){        int a, b; cin >> a >> b;        int divs = a/b;                if(divs*b-a < 0){            cout << b+(divs*b-a) << "\n";        }        else cout << divs*b-a << "\n";    }     return 0;}
