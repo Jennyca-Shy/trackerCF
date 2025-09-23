@@ -1,0 +1,1 @@
+#include <iostream>#include <vector>using namespace std; int main(){    long long x; cin >> x;    vector<int> bills = {100, 20, 10, 5, 1};    int sums = 0;    int temp;        for(int i=0; i<5; i++){        temp = x/bills[i];        sums += temp;        x-= bills[i]*temp;        }        cout << sums;        return 0;}
